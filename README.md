@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Putri</h1>
-<h3 align="center">A passionate frontend developer</h3>
+<h3 align="center">A tech enthusiast passionate about Frontend Development, Data Analytics, and Artificial Intelligence</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shiro03kuuhaku&label=Profile%20views&color=0e75b6&style=flat" alt="shiro03kuuhaku" /> </p>
 
-- 🌱 I’m currently learning **JavaScript, React.js, Node.js**
+- 🌱 My current areas of interest include JavaScript, React.js, Node.js, Python, SQL, Machine Learning, and Data Visualization, along with various tools and technologies used in these fields**
 
 - 💬 Ask me about **C++, Java, Python, or CSS**
 
